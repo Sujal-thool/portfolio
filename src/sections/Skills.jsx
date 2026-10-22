@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { Server, Wrench, Layout } from 'lucide-react';
+import { Cloud, Server, GitBranch, Shield, Activity, Wrench } from 'lucide-react';
 
 const SkillCategory = ({ title, icon: Icon, skills, delay }) => (
     <motion.div
@@ -31,22 +31,40 @@ const SkillCategory = ({ title, icon: Icon, skills, delay }) => (
 const Skills = () => {
     const categories = [
         {
-            title: "Frontend",
-            icon: Layout,
-            skills: ["React", "HTML", "Tailwindcss"],
+            title: "Cloud Platforms",
+            icon: Cloud,
+            skills: ["AWS EC2", "AWS S3", "AWS Lambda", "AWS RDS", "AWS CloudFront", "AWS IAM", "AWS VPC"],
             delay: 0.1
         },
         {
-            title: "Backend",
+            title: "Containers & Orchestration",
             icon: Server,
-            skills: ["Node.js", "Express"],
+            skills: ["Docker", "Kubernetes", "Helm", "Docker Compose", "Amazon EKS", "Amazon ECS"],
             delay: 0.2
         },
         {
-            title: "Tools & DevOps",
-            icon: Wrench,
-            skills: ["Git", "Github", "Vite", "AWS"],
+            title: "CI/CD & Automation",
+            icon: GitBranch,
+            skills: ["Jenkins", "GitHub Actions", "GitLab CI", "Terraform", "Ansible", "AWS CodePipeline"],
             delay: 0.3
+        },
+        {
+            title: "Monitoring & Observability",
+            icon: Activity,
+            skills: ["Prometheus", "Grafana", "AWS CloudWatch", "ELK Stack", "Datadog"],
+            delay: 0.4
+        },
+        {
+            title: "Security & Networking",
+            icon: Shield,
+            skills: ["AWS WAF", "SSL/TLS", "VPN", "IAM Policies", "Security Groups", "NACL"],
+            delay: 0.5
+        },
+        {
+            title: "Scripting & Tools",
+            icon: Wrench,
+            skills: ["Bash", "Python", "Git", "Linux", "YAML", "JSON", "Nginx"],
+            delay: 0.6
         },
     ];
 
@@ -65,8 +83,8 @@ const Skills = () => {
                     <div className="h-1 w-20 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full"></div>
                 </motion.div>
 
-                <div className="grid md:grid-cols-3 gap-8">
-                    {categories.map((cat, index) => (
+                <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    {categories.map((cat) => (
                         <SkillCategory key={cat.title} {...cat} />
                     ))}
                 </div>

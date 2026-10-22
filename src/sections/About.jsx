@@ -17,10 +17,10 @@ const About = () => {
                     </h2>
                     <Card>
                         <p className="text-gray-300 leading-relaxed mb-4 text-center md:text-left">
-                            I am a Full Stack Developer, crafting immersive digital experiences with modern frontend technologies, innovative UI design, and powerful backend architecture.
+                            I am a Cloud & DevOps Engineer passionate about building reliable, scalable, and automated cloud infrastructure. I design and manage systems on AWS, orchestrate containers with Kubernetes, and automate everything with CI/CD pipelines — turning complex deployments into seamless operations.
                         </p>
                         <p className="text-gray-300 leading-relaxed text-center md:text-left">
-                            I specialize in the React ecosystem, blending technical precision with artistic flair. Whether it's architecting complex applications or crafting pixel-perfect animations, I approach every project with the mindset of an artisan.
+                            I specialize in bridging the gap between development and operations — crafting Infrastructure as Code with Terraform, monitoring production systems with Prometheus & Grafana, and ensuring zero-downtime deployments. Every pipeline I build is engineered with the precision of a spacecraft's navigation system.
                         </p>
                     </Card>
 

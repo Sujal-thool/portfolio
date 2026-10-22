@@ -4,24 +4,45 @@ import Card from '../components/ui/Card';
 
 const projects = [
     {
-        title: "Gamified Environmental Education System",
-        description: "A gamified mobile/web platform or app that teaches students about environmental issues through interactive lessons, challenges, quizzes, and real-world tasks (e.g., tree-planting, waste segregation).",
-        tags: ["React", "Node.js", "MongoDB", "Tailwind", "Express.js"],
-        github: "https://github.com/Sujal-thool/Gamefied-environmental-education",
+        title: "Kubernetes Multi-Cluster Auto-Scaler",
+        description: "Designed and deployed a production-grade Kubernetes setup on AWS EKS with Horizontal Pod Autoscaler (HPA) and Cluster Autoscaler. Supports zero-downtime rolling updates and traffic-based auto-scaling across multiple availability zones.",
+        tags: ["Kubernetes", "AWS EKS", "Helm", "Terraform", "HPA"],
+        github: "https://github.com/Sujal-thool",
         live: "#"
     },
     {
-        title: "Beach Explorer",
-        description: "A web app that allows users to explore beaches conditions(alerts) and weather.",
-        tags: ["React", "Tailwind"],
-        github: "https://github.com/Sujal-thool/Beach-explorer",
+        title: "CI/CD Pipeline with Jenkins & GitHub Actions",
+        description: "Built a fully automated CI/CD pipeline for a microservices application — from code commit to container build, Docker image push to ECR, and zero-downtime deployment on ECS Fargate. Integrated SonarQube for code quality gates.",
+        tags: ["Jenkins", "GitHub Actions", "Docker", "AWS ECR", "AWS ECS", "SonarQube"],
+        github: "https://github.com/Sujal-thool",
         live: "#"
     },
     {
-        title: "Inventory Management System",
-        description: "smart inventory management system for small scale businesses.",
-        tags: ["React", "Spring Boot", "Mysql"],
-        github: "https://github.com/Sujal-thool/management",
+        title: "Infrastructure as Code with Terraform",
+        description: "Provisioned a complete AWS cloud environment using Terraform modules — including VPC, subnets, security groups, EC2 auto-scaling groups, RDS, and S3 buckets. Implemented remote state management with S3 backend and DynamoDB locking.",
+        tags: ["Terraform", "AWS VPC", "EC2", "RDS", "S3", "IaC"],
+        github: "https://github.com/Sujal-thool",
+        live: "#"
+    },
+    {
+        title: "Centralized Monitoring Stack (Prometheus + Grafana)",
+        description: "Set up a full observability platform using Prometheus for metrics collection and Grafana for real-time dashboards. Configured alerting rules with PagerDuty integration and deployed on Kubernetes using Helm charts.",
+        tags: ["Prometheus", "Grafana", "Kubernetes", "Helm", "Alerting"],
+        github: "https://github.com/Sujal-thool",
+        live: "#"
+    },
+    {
+        title: "Serverless Data Pipeline on AWS",
+        description: "Architected a serverless ETL pipeline using AWS Lambda, SQS, S3, and DynamoDB triggered by S3 events. Automated with EventBridge scheduler and monitored via CloudWatch metrics and alarms.",
+        tags: ["AWS Lambda", "SQS", "DynamoDB", "S3", "EventBridge", "CloudWatch"],
+        github: "https://github.com/Sujal-thool",
+        live: "#"
+    },
+    {
+        title: "Dockerized Microservices with API Gateway",
+        description: "Containerized a Node.js microservices application using Docker Compose for local development and deployed to AWS ECS. Configured AWS API Gateway as the single entry point with rate limiting and JWT authentication.",
+        tags: ["Docker", "AWS ECS", "API Gateway", "Node.js", "JWT", "Microservices"],
+        github: "https://github.com/Sujal-thool",
         live: "#"
     }
 ];
@@ -51,7 +72,7 @@ const ProjectCard = ({ project, index }) => (
                 </div>
 
                 <div className="flex items-center gap-4 pt-4 border-t border-white/10">
-                    <a href={project.github} className="flex items-center gap-2 text-sm text-gray-300 hover:text-white transition-colors">
+                    <a href={project.github} target="_blank" rel="noreferrer" className="flex items-center gap-2 text-sm text-gray-300 hover:text-white transition-colors">
                         <Github size={16} /> Code
                     </a>
                     <a href={project.live} className="flex items-center gap-2 text-sm text-gray-300 hover:text-white transition-colors">
@@ -74,7 +95,7 @@ const Projects = () => {
                     className="text-center mb-16"
                 >
                     <h2 className="text-3xl md:text-4xl font-bold font-display mb-4">
-                        <span className="text-secondary-400">03.</span> Featured Works
+                        <span className="text-secondary-400">03.</span> Featured Deployments
                     </h2>
                     <div className="h-1 w-20 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full"></div>
                 </motion.div>

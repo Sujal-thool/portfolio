@@ -56,7 +56,7 @@ const Contact = () => {
                         <span className="text-secondary-400">04.</span> Initialize Contact
                     </h2>
                     <p className="text-gray-400 max-w-xl mx-auto">
-                        Ready to explore smooth user experiences? My sensors are open for new opportunities and collaborations.
+                        Ready to spin up a new mission? My uptime is 99.9% — reach out for cloud architecture consulting, DevOps collaborations, or new opportunities.
                     </p>
                 </motion.div>
 
@@ -69,9 +69,9 @@ const Contact = () => {
                         transition={{ duration: 0.5 }}
                         className="space-y-8"
                     >
-                        <h3 className="text-2xl font-bold text-white">Transmissions Channel</h3>
+                        <h3 className="text-2xl font-bold text-white">Transmission Channel</h3>
                         <p className="text-gray-300">
-                            Feel free to reach out. I am always open to discussing new projects, creative ideas or opportunities to be part of your visions.
+                            Feel free to reach out. I'm always open to discussing cloud architecture, DevOps strategy, open-source contributions, or exciting new opportunities.
                         </p>
 
                         <div className="space-y-4">

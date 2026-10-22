@@ -11,7 +11,7 @@ const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.2 }}
                     className="text-primary-400 font-medium mb-4 tracking-wider uppercase text-sm"
                 >
-                    Welcome to my universe
+                    Welcome to my cloud universe
                 </motion.p>
 
                 <motion.h1
@@ -20,7 +20,7 @@ const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.4 }}
                     className="text-5xl md:text-7xl font-bold font-display mb-6 bg-clip-text text-transparent bg-gradient-to-r from-white via-blue-100 to-gray-400 text-glow"
                 >
-                    Building the Future <br /> of <span className="text-primary-400"> Development</span>
+                    Architecting the Cloud <br /> of <span className="text-primary-400">Tomorrow</span>
                 </motion.h1>
 
                 <motion.p
@@ -29,7 +29,7 @@ const Hero = () => {
                     transition={{ duration: 0.5, delay: 0.6 }}
                     className="text-gray-300 text-lg md:text-xl mb-10 max-w-2xl mx-auto leading-relaxed"
                 >
-                    I'm a Full Stack Developer capable of crafting immersive web experiences with modern technologies and futuristic interfaces.
+                    I'm a Cloud & DevOps Engineer building scalable infrastructure, automating pipelines, and deploying resilient systems across AWS, Docker, and Kubernetes.
                 </motion.p>
 
                 <motion.div
